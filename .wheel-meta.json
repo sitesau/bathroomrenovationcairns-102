@@ -1,0 +1,19 @@
+{
+  "wheel_id": 152,
+  "structure": "umbrella",
+  "slug": "bathroomrenovationcairns-102",
+  "project": "bathroom-renovations-cairns-costs-3e4f40dde7c108b5993b340d7498d",
+  "parent_t1_ref": "bathroomrenovationcairns-150",
+  "node_role": "feeder",
+  "money_target": "bathroomrenovationcairns.com.au",
+  "primary_kw": "bathroom renovations cairns costs",
+  "intended_url": "https://sites-e470-2.web.app/bathroom-renovations-cairns-costs-3e4f40dde7c108b5993b340d7498d/",
+  "writeback_nonce": "00b32f46f9237f53",
+  "links": [
+    {
+      "target_url": "http://bathroom-renovations-cairns-42e7190941b0b0693a4ec762702d017c579.s3-website-ap-southeast-2.amazonaws.com/index.html",
+      "anchor": "bathroom renovations cairns",
+      "rel": "follow"
+    }
+  ]
+}
